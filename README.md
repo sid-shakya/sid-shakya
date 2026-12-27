@@ -19,10 +19,10 @@
   - Next up: **M.S. in Applied Information Technology** (Cybersecurity)
 - 🌱 **Before GMU:** A.A.S. in Applied Sciences (Cybersecurity), Northern Virginia Community College (NOVA)
 - 🏅 **Certifications:**
-  - ![Security+](https://www.credly.com/badges/d9ca9d73-d6ef-43ba-920e-1a5a27229d21)
-  - ![Linux+](https://www.credly.com/badges/af31d176-e676-4fa6-a3c9-17cdb7df7c0c)
-  - ![CySA+](https://www.credly.com/badges/97154d10-354e-46fa-aa85-c1cf5931b378)
-  - ![CSAP](https://www.credly.com/badges/53466a73-ea8b-4bbc-9fd4-6c218ec15d8f)
+  - <a href="https://www.credly.com/badges/d9ca9d73-d6ef-43ba-920e-1a5a27229d21"><img src="https://images.credly.com/images/80d8a06a-c384-42bf-ad36-db81bce5adce/linkedin_thumb_blob" alt="CompTIA Security+" height="90"></a>
+  - <a href="https://www.credly.com/badges/af31d176-e676-4fa6-a3c9-17cdb7df7c0c"><img src="https://images.credly.com/images/c8ba8fa6-ab8b-4df7-879f-4ae7b98b2765/linkedin_thumb_blob" alt="CompTIA Linux+" height="90"></a>
+  - <a href="https://www.credly.com/badges/97154d10-354e-46fa-aa85-c1cf5931b378"><img src="https://images.credly.com/images/dcd99b5b-da24-40a6-9364-62126d590c37/linkedin_thumb_blob" alt="CompTIA CySA+" height="90"></a>
+  - <a href="https://www.credly.com/badges/53466a73-ea8b-4bbc-9fd4-6c218ec15d8f"><img src="https://images.credly.com/images/ba1b8072-8ebe-432c-88e5-05bc809c624a/linkedin_thumb_CompTIA_CSAP.png" alt="CompTIA CSAP" height="90"></a>
 - 🎖️ **Scholarship:** CyberCorps® Scholarship for Service (SFS)
 
 ## 🚀 What I've Worked On
