@@ -19,10 +19,10 @@
   - Next up: **M.S. in Applied Information Technology** (Cybersecurity)
 - 🌱 **Before GMU:** A.A.S. in Applied Sciences (Cybersecurity), Northern Virginia Community College (NOVA)
 - 🏅 **Certifications:**
-  - ![Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?logo=comptia&logoColor=white)
-  - ![Linux+](https://img.shields.io/badge/CompTIA-Linux%2B-red?logo=comptia&logoColor=white)
-  - ![CySA+](https://img.shields.io/badge/CompTIA-CySA%2B-red?logo=comptia&logoColor=white)
-  - ![CSAP](https://img.shields.io/badge/CompTIA-CSAP-red?logo=comptia&logoColor=white)
+  - ![Security+](https://www.credly.com/badges/d9ca9d73-d6ef-43ba-920e-1a5a27229d21)
+  - ![Linux+](https://www.credly.com/badges/af31d176-e676-4fa6-a3c9-17cdb7df7c0c)
+  - ![CySA+](https://www.credly.com/badges/97154d10-354e-46fa-aa85-c1cf5931b378)
+  - ![CSAP](https://www.credly.com/badges/53466a73-ea8b-4bbc-9fd4-6c218ec15d8f)
 - 🎖️ **Scholarship:** CyberCorps® Scholarship for Service (SFS)
 
 ## 🚀 What I've Worked On
