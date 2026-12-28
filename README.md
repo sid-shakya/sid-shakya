@@ -52,6 +52,19 @@ I work at the **National Nuclear Security Administration**, part of the U.S. Dep
 | 📐 **Frameworks** | NIST RMF · NIST CSF · MITRE ATT&CK |
 | 🌍 **Languages** | English · Nepali · Newari · Spanish |
 
+## 📁 Projects
+
+### Digital Forensics, Investigation, and Response
+
+- [Applying-the-Daubert-Standard-to-Forensic-Evidence](https://github.com/sid-shakya/Applying-the-Daubert-Standard-to-Forensic-Evidence)
+- [Conducting-an-Incident-Response-Investigation](https://github.com/sid-shakya/Conducting-an-Incident-Response-Investigation)
+- [Conducting-Forensic-Investigations-on-Linux-Systems](https://github.com/sid-shakya/Conducting-Forensic-Investigations-on-Linux-Systems)
+- [Installing-and-Deploying-Hackazon](https://github.com/sid-shakya/Installing-and-Deploying-Hackazon)
+- [Performing-a-Vulnerability-Assessment-on-the-Hackazon](https://github.com/sid-shakya/Performing-a-Vulnerability-Assessment-on-the-Hackazon)
+- [Recognizing-the-Use-of-Steganography-in-Forensic-Evidence](https://github.com/sid-shakya/Recognizing-the-Use-of-Steganography-in-Forensic-Evidence)
+- [Recovering-Deleted-and-Damaged-Files](https://github.com/sid-shakya/Recovering-Deleted-and-Damaged-Files)
+- [The-Analysis-of-a-Compromised-128MB-USB-Flash-Drive](https://github.com/sid-shakya/The-Analysis-of-a-Compromised-128MB-USB-Flash-Drive)
+
 ## My Federal Career Plan
 
 My goal: **work for the federal government as a cybersecurity professional.** 🎯
@@ -78,17 +91,3 @@ My goal: **work for the federal government as a cybersecurity professional.** �
 ⭐ Thanks for stopping by! Feel free to star, follow, or reach out. ⭐
 
 </div>
-<!--
-**sid-shakya/sid-shakya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
