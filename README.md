@@ -2,7 +2,7 @@
 
 # 🛡️ Siddartha Shakya
 
-### 🔐 Cybersecurity Student · 🇺🇸 U.S. Citizen · 🏛️ Future Federal Cyber Pro
+### 🔐 Cybersecurity Student · U.S. Citizen · 🏛️ Future Federal Cyber Pro
 
 <img src="https://img.shields.io/badge/Status-Student-blue?style=for-the-badge" alt="Status"> <img src="https://img.shields.io/badge/Scholarship-CyberCorps%20SFS-darkgreen?style=for-the-badge" alt="SFS"> <img src="https://img.shields.io/badge/Clearance-Ready-orange?style=for-the-badge" alt="Clearance">
 
