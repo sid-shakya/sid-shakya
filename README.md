@@ -52,7 +52,7 @@ I work at the **National Nuclear Security Administration**, part of the U.S. Dep
 | 📐 **Frameworks** | NIST RMF · NIST CSF · MITRE ATT&CK |
 | 🌍 **Languages** | English · Nepali · Newari · Spanish |
 
-## 🇺🇸 My Federal Career Plan
+## My Federal Career Plan
 
 My goal: **work for the federal government as a cybersecurity professional.** 🎯
 
