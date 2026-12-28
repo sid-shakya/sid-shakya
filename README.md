@@ -65,6 +65,22 @@ I work at the **National Nuclear Security Administration**, part of the U.S. Dep
 - [Recovering-Deleted-and-Damaged-Files](https://github.com/sid-shakya/Recovering-Deleted-and-Damaged-Files)
 - [The-Analysis-of-a-Compromised-128MB-USB-Flash-Drive](https://github.com/sid-shakya/The-Analysis-of-a-Compromised-128MB-USB-Flash-Drive)
 
+### Cloud Computing
+
+- [Building-a-VPC-and-Launch-a-Web-Server](https://github.com/sid-shakya/Building-a-VPC-and-Launch-a-Web-Server)
+- [Building-a-Website](https://github.com/sid-shakya/Building-a-Website)
+- [Creating-Database-in-GCP](https://github.com/sid-shakya/Creating-Database-in-GCP)
+- [Creating-Storage-in-Azure-and-GCP](https://github.com/sid-shakya/Creating-Storage-in-Azure-and-GCP)
+- [Creating-VM-in-Azure-and-Compute-Engine-in-GCP](https://github.com/sid-shakya/Creating-VM-in-Azure-and-Compute-Engine-in-GCP)
+- [Deploying-a-Scalable-Load-Balanced-Application](https://github.com/sid-shakya/Deploying-a-Scalable-Load-Balanced-Application)
+- [Installing-Docker-and-Deploying-Containers-on-an-AWS-EC2-Instance](https://github.com/sid-shakya/Installing-Docker-and-Deploying-Containers-on-an-AWS-EC2-Instance)
+- [Introduction-to-Amazon-EC2](https://github.com/sid-shakya/Introduction-to-Amazon-EC2)
+- [Introduction-to-AWS-IAM](https://github.com/sid-shakya/Introduction-to-AWS-IAM)
+- [Introduction-to-SQL-for-BigQuery-and-Cloud-SQL](https://github.com/sid-shakya/Introduction-to-SQL-for-BigQuery-and-Cloud-SQL)
+- [Monitoring-Infrastructure](https://github.com/sid-shakya/Monitoring-Infrastructure)
+- [Setting-Up-Amazon-RDS-and-Connecting-to-Web-Server-3](https://github.com/sid-shakya/Setting-Up-Amazon-RDS-and-Connecting-to-Web-Server-3)
+- [Working-with-EBS](https://github.com/sid-shakya/Working-with-EBS)
+
 ## My Federal Career Plan
 
 My goal: **work for the federal government as a cybersecurity professional.** 🎯
