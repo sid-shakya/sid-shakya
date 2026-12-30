@@ -95,6 +95,26 @@ I work at the **National Nuclear Security Administration**, part of the U.S. Dep
 - [Setting-Up-Amazon-RDS-and-Connecting-to-Web-Server-3](https://github.com/sid-shakya/Setting-Up-Amazon-RDS-and-Connecting-to-Web-Server-3)
 - [Working-with-EBS](https://github.com/sid-shakya/Working-with-EBS)
 
+### Database Design, SQL, and AI-Augmented Data Management
+
+- [Analyzing-a-Relational-Algebra-Expression-for-Graduate-Student-Grades](https://github.com/sid-shakya/Analyzing-a-Relational-Algebra-Expression-for-Graduate-Student-Grades)
+- [Answering-Business-Questions-with-Subqueries-in-the-JustLee-Books-Database](https://github.com/sid-shakya/Answering-Business-Questions-with-Subqueries-in-the-JustLee-Books-Database)
+- [Creating-Tables-and-Constraints-for-a-Pet-Salon-Database](https://github.com/sid-shakya/Creating-Tables-and-Constraints-for-a-Pet-Salon-Database)
+- [Designing-an-Advanced-Relational-Database-for-a-Pet-Grooming-Business](https://github.com/sid-shakya/Designing-an-Advanced-Relational-Database-for-a-Pet-Grooming-Business)
+- [Designing-an-EERD-for-ABC-Corporation](https://github.com/sid-shakya/Designing-an-EERD-for-ABC-Corporation)
+- [Designing-an-ERD-for-a-Medical-Clinic](https://github.com/sid-shakya/Designing-an-ERD-for-a-Medical-Clinic)
+- [Finding-Design-Errors-in-a-Pre-Designed-ERD](https://github.com/sid-shakya/Finding-Design-Errors-in-a-Pre-Designed-ERD)
+- [How-AI-Makes-Relational-Databases-Smarter](https://github.com/sid-shakya/How-AI-Makes-Relational-Databases-Smarter)
+- [Identifying-ERD-Elements-in-a-Team-Diagram](https://github.com/sid-shakya/Identifying-ERD-Elements-in-a-Team-Diagram)
+- [Joining-Books-Publishers-and-Authors-with-SQL-Joins](https://github.com/sid-shakya/Joining-Books-Publishers-and-Authors-with-SQL-Joins)
+- [Managing-Tables-and-Constraints-in-Oracle-SQL](https://github.com/sid-shakya/Managing-Tables-and-Constraints-in-Oracle-SQL)
+- [Nesting-Subqueries-and-MERGE-in-a-Pet-Grooming-Database](https://github.com/sid-shakya/Nesting-Subqueries-and-MERGE-in-a-Pet-Grooming-Database)
+- [Normalizing-Event-Registration-Data-to-3NF](https://github.com/sid-shakya/Normalizing-Event-Registration-Data-to-3NF)
+- [Populating-a-Pet-Salon-Database-with-INSERT-and-COMMIT](https://github.com/sid-shakya/Populating-a-Pet-Salon-Database-with-INSERT-and-COMMIT)
+- [Querying-the-JustLee-Books-Database-with-Single-Row-and-Group-Functions](https://github.com/sid-shakya/Querying-the-JustLee-Books-Database-with-Single-Row-and-Group-Functions)
+- [Summarizing-Bookstore-Orders-with-Single-Row-and-Group-Functions](https://github.com/sid-shakya/Summarizing-Bookstore-Orders-with-Single-Row-and-Group-Functions)
+- [Writing-Basic-SQL-SELECT-Statements](https://github.com/sid-shakya/Writing-Basic-SQL-SELECT-Statements)
+
 ## My Federal Career Plan
 
 My goal: **work for the federal government as a cybersecurity professional.** 🎯
