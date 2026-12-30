@@ -65,6 +65,20 @@ I work at the **National Nuclear Security Administration**, part of the U.S. Dep
 - [Recovering-Deleted-and-Damaged-Files](https://github.com/sid-shakya/Recovering-Deleted-and-Damaged-Files)
 - [The-Analysis-of-a-Compromised-128MB-USB-Flash-Drive](https://github.com/sid-shakya/The-Analysis-of-a-Compromised-128MB-USB-Flash-Drive)
 
+### Cloud Security
+
+- [Creating-an-IAM-User](https://github.com/sid-shakya/Creating-an-IAM-User)
+- [Creating-IAM-Groups](https://github.com/sid-shakya/Creating-IAM-Groups)
+- [Enable-MFA-on-AWS-Account](https://github.com/sid-shakya/Enable-MFA-on-AWS-Account)
+- [Encrypting-data-using-AWS-KMS](https://github.com/sid-shakya/Encrypting-data-using-AWS-KMS)
+- [Logging-AWS-activity-with-CloudTrail](https://github.com/sid-shakya/Logging-AWS-activity-with-CloudTrail)
+- [Monitoring-Detecting-security-issues-using-AWS-Config](https://github.com/sid-shakya/Monitoring-Detecting-security-issues-using-AWS-Config)
+- [Protecting-data-in-transit-using-HTTPS](https://github.com/sid-shakya/Protecting-data-in-transit-using-HTTPS)
+- [Secure-VPC-Resources-by-Using-Security-Groups](https://github.com/sid-shakya/Secure-VPC-Resources-by-Using-Security-Groups)
+- [Securing-network-traffic-using-NACL](https://github.com/sid-shakya/Securing-network-traffic-using-NACL)
+- [Using-AWS-WAF](https://github.com/sid-shakya/Using-AWS-WAF)
+- [Working-in-GCP-and-Azure](https://github.com/sid-shakya/Working-in-GCP-and-Azure)
+
 ### Cloud Computing
 
 - [Building-a-VPC-and-Launch-a-Web-Server](https://github.com/sid-shakya/Building-a-VPC-and-Launch-a-Web-Server)
