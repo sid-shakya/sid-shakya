@@ -115,6 +115,20 @@ I work at the **National Nuclear Security Administration**, part of the U.S. Dep
 - [Summarizing-Bookstore-Orders-with-Single-Row-and-Group-Functions](https://github.com/sid-shakya/Summarizing-Bookstore-Orders-with-Single-Row-and-Group-Functions)
 - [Writing-Basic-SQL-SELECT-Statements](https://github.com/sid-shakya/Writing-Basic-SQL-SELECT-Statements)
 
+### Python Algorithms and Data Structures
+
+- [AlphaRank-AI-Stock-Screener-with-Quick-Sort](https://github.com/sid-shakya/AlphaRank-AI-Stock-Screener-with-Quick-Sort)
+- [Building-Stack-and-Queue-Libraries-in-Python](https://github.com/sid-shakya/Building-Stack-and-Queue-Libraries-in-Python)
+- [Comparing-Selection-Sort-and-Insertion-Sort-Growth-Rates](https://github.com/sid-shakya/Comparing-Selection-Sort-and-Insertion-Sort-Growth-Rates)
+- [Finding-a-Minimum-Spanning-Tree-by-Hand-with-Kruskal](https://github.com/sid-shakya/Finding-a-Minimum-Spanning-Tree-by-Hand-with-Kruskal)
+- [Fund-Finder-Choosing-an-Index-Fund-with-Binary-Search](https://github.com/sid-shakya/Fund-Finder-Choosing-an-Index-Fund-with-Binary-Search)
+- [Measuring-the-Order-of-Growth-of-a-Bracket-Validator-for-Trading-Rules](https://github.com/sid-shakya/Measuring-the-Order-of-Growth-of-a-Bracket-Validator-for-Trading-Rules)
+- [Ranking-a-Stock-Watchlist-with-Selection-Sort](https://github.com/sid-shakya/Ranking-a-Stock-Watchlist-with-Selection-Sort)
+- [Sorting-Stock-Trades-by-Time-with-Bottom-Up-Merge-Sort](https://github.com/sid-shakya/Sorting-Stock-Trades-by-Time-with-Bottom-Up-Merge-Sort)
+- [Testing-and-Timing-Merge-Sorts-in-Python](https://github.com/sid-shakya/Testing-and-Timing-Merge-Sorts-in-Python)
+- [Timing-a-Sum-of-N-Numbers-to-Choose-a-Reliable-Trial-Count](https://github.com/sid-shakya/Timing-a-Sum-of-N-Numbers-to-Choose-a-Reliable-Trial-Count)
+- [Tracking-Stock-Price-Alerts-with-a-Stack](https://github.com/sid-shakya/Tracking-Stock-Price-Alerts-with-a-Stack)
+
 ## My Federal Career Plan
 
 My goal: **work for the federal government as a cybersecurity professional.** 🎯
